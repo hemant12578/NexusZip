@@ -1,0 +1,6 @@
+fastapi
+scikit-learn
+nltk
+google-genai
+pydantic
+python-dotenv
